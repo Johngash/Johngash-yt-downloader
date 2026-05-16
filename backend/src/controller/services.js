@@ -12,4 +12,10 @@ const fetchData = async (url) => {
   }
 }
 
+const downloadYt = async (url, format, quality) => {
+  ytdlp(url, {
+    // format: 
+  })
+}
+
 module.exports = fetchData
